@@ -1,4 +1,4 @@
-**🤖 AI JOBS MARKET ANALYSIS REPORT**
+<img width="1667" height="878" alt="image" src="https://github.com/user-attachments/assets/66253e99-4f91-414d-8e36-c1d9363686d0" />**🤖 AI JOBS MARKET ANALYSIS REPORT**
 A comprehensive **Power BI report** that explores the global AI job market using interactive visualizations. This project analyzes salary trends, job demand, work arrangements, geographic differences, company characteristics, and workforce risks to provide insights into the rapidly evolving AI industry.
 
 **📌 Project Overview**
@@ -14,13 +14,15 @@ The report is designed for:
 **📊 Report Pages**
 *Page 1 – Jobs & Work Mode Overview*
 Provides a high-level snapshot of the AI job market.
-*Key Metrics*
+
+**Key Metrics**
 * Total Job Openings
 * Average Global Salary
 * Employee Satisfaction
 * Job Security
 * Percentage of Remote Jobs
-*Visualizations*
+  
+**Visualizations**
 * Salary by Experience Level
 * Work Mode Distribution
 * Job Listings Over Time
@@ -28,13 +30,15 @@ Provides a high-level snapshot of the AI job market.
 
 **Page 2 – Global Salary Insights**
 Focuses on salary comparisons across countries, industries, and AI roles.
-*Key Metrics*
+
+**Key Metrics**
 * Highest Paying Country
 * Highest Paying Industry
 * Average Global Salary
 * Salary Gap
 * Median Salary
-*Visualizations*
+  
+**Visualizations**
 * Jobs Above $100K by Country
 * Average Salary by AI Role
 * Salary Trend Over Time
@@ -65,7 +69,7 @@ Analyzes company size and its relationship with salary, hiring, and automation r
 * Salary Range
 * Highest Automation Risk Industry
   
-*Visualizations**
+**Visualizations**
 * Jobs by Company Size
 * Salary vs Automation Risk
 * Annual Job Count
