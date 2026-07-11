@@ -1,4 +1,4 @@
-<img width="1667" height="878" alt="image" src="https://github.com/user-attachments/assets/66253e99-4f91-414d-8e36-c1d9363686d0" />**🤖 AI JOBS MARKET ANALYSIS REPORT**
+**🤖 AI JOBS MARKET ANALYSIS REPORT**
 A comprehensive **Power BI report** that explores the global AI job market using interactive visualizations. This project analyzes salary trends, job demand, work arrangements, geographic differences, company characteristics, and workforce risks to provide insights into the rapidly evolving AI industry.
 
 **📌 Project Overview**
