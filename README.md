@@ -123,8 +123,6 @@ Deep Dive Analysis
 
 **👤 Author**
 **Rachel Konadu Gyamfi**
-B.Sc. Computer Science | Kwame Nkrumah University of Science and Technology
-
 A Data Analyst with an interest in Business Intelligence, Data Visualization, SQL, Python, and Power BI.
 
 **LinkedIn: linkedin.com/in/rachel-konadu-gyamfi**
