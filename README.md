@@ -24,7 +24,7 @@ It is designed for:
 
 ## Page 1 – Jobs & Work Mode Overview
 
-![Dashboard Overview](Images/ai-jobs-page1.png)
+![Dashboard Overview](Images/ai-jobs-page-1.png)
 
 Provides a high-level snapshot of the AI job market.
 
@@ -47,7 +47,7 @@ Provides a high-level snapshot of the AI job market.
 
 ## Page 2 – Global Salary Insights
 
-![Salary Analysis](Images/ai-jobs-page2.png)
+![Salary Analysis](Images/ai-jobs-page-2.png)
 
 Focuses on salary comparisons across countries, industries, and AI roles.
 
@@ -70,7 +70,7 @@ Focuses on salary comparisons across countries, industries, and AI roles.
 
 ## Page 3 – Global Trends & Workforce Intelligence
 
-![Global Trends](Images/ai-jobs-page3.png)
+![Global Trends](Images/ai-jobs-page-3.png)
 
 Examines regional employment patterns and workforce risks.
 
@@ -93,7 +93,7 @@ Examines regional employment patterns and workforce risks.
 
 ## Page 4 – Deep Dive Analysis
 
-![Deep Dive](Images/ai-jobs-page4.png)
+![Deep Dive](Images/ai-jobs-page-4.png)
 
 Analyzes company size and its relationship with salary, hiring, and automation risk.
 
