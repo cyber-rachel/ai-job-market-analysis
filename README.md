@@ -12,6 +12,7 @@ The report is designed for:
 * Data analysts looking for labor market insights
 
 **📊 Report Pages**
+
 *Page 1 – Jobs & Work Mode Overview*
 Provides a high-level snapshot of the AI job market.
 
