@@ -24,7 +24,7 @@ It is designed for:
 
 ## Page 1 – Jobs & Work Mode Overview
 
-![Dashboard Overview](Images/ai-jobs-page-1.png)
+![Dashboard Overview](Images/ai—jobs-page 1.png)
 
 Provides a high-level snapshot of the AI job market.
 
