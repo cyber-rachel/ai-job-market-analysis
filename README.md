@@ -1,7 +1,9 @@
 **🤖 AI JOBS MARKET ANALYSIS REPORT**
+
 A comprehensive **Power BI report** that explores the global AI job market using interactive visualizations. This project analyzes salary trends, job demand, work arrangements, geographic differences, company characteristics, and workforce risks to provide insights into the rapidly evolving AI industry.
 
 **📌 Project Overview**
+
 The AI industry continues to expand globally, creating new career opportunities across multiple specializations. This dashboard provides an interactive analysis of AI job postings and salaries across countries, industries, experience levels, and company sizes.
 
 The report is designed for:
