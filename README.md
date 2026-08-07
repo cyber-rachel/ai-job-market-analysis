@@ -24,8 +24,7 @@ It is designed for:
 
 ## Page 1 – Jobs & Work Mode Overview
 
-![Dashboard Overview](Images/ai—jobs-page 1.png)
-
+![Overview Dashboard](Images/overview.png)
 Provides a high-level snapshot of the AI job market.
 
 ### KPIs
@@ -47,7 +46,7 @@ Provides a high-level snapshot of the AI job market.
 
 ## Page 2 – Global Salary Insights
 
-![Salary Analysis](Images/ai-jobs-page-2.png)
+![Salary Insights](Images/salary_insights.png)
 
 Focuses on salary comparisons across countries, industries, and AI roles.
 
@@ -70,7 +69,7 @@ Focuses on salary comparisons across countries, industries, and AI roles.
 
 ## Page 3 – Global Trends & Workforce Intelligence
 
-![Global Trends](Images/ai-jobs-page-3.png)
+![Global Trends](Images/global_trends.png)
 
 Examines regional employment patterns and workforce risks.
 
@@ -93,7 +92,7 @@ Examines regional employment patterns and workforce risks.
 
 ## Page 4 – Deep Dive Analysis
 
-![Deep Dive](Images/ai-jobs-page-4.png)
+![Deep Dive Analysis](Images/deep_dive_analysis.png)
 
 Analyzes company size and its relationship with salary, hiring, and automation risk.
 
